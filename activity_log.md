@@ -10871,3 +10871,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Office Administrator** at GROOTS Kenya (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/office-administrator-groots-kenya/
+
+## 2026-11-28 22:25 UTC — 1 new job(s)
+
+- **Office Administrator** at GROOTS Kenya (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/office-administrator-groots-kenya/
