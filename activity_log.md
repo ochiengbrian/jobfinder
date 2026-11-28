@@ -10866,3 +10866,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/supervisor-network-technologies-sbm-bank-2/
 - **Manager, Credit Monitoring & Control (Commercial and Consumer Banking)** at SBM Bank (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/manager-credit-monitoring-control-commercial-consumer-banking-sbm-bank/
+
+## 2026-11-28 15:00 UTC — 1 new job(s)
+
+- **Office Administrator** at GROOTS Kenya (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/office-administrator-groots-kenya/
