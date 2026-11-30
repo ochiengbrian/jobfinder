@@ -10876,3 +10876,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Office Administrator** at GROOTS Kenya (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/office-administrator-groots-kenya/
+
+## 2026-11-30 18:09 UTC — 4 new job(s)
+
+- **ICT Officer Interns - 6 Posts** at Kenya Electricity Generating Company PLC, KenGen (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-interns-6-posts-kenya-electricity-generating-company-kengen
+- **Senior ICT Officer** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-sheer-logistics
+- **Information Technology (IT) Officer** at Acorn Hospital Mombasa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/information-technology-it-officer-acorn-hospital-mombasa
+- **Manager, Credit Monitoring & Control (Corporate)** at SBM Bank (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/manager-credit-monitoring-control-corporate-sbm-bank/
