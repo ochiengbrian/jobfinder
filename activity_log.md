@@ -10887,3 +10887,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/information-technology-it-officer-acorn-hospital-mombasa
 - **Manager, Credit Monitoring & Control (Corporate)** at SBM Bank (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/manager-credit-monitoring-control-corporate-sbm-bank/
+
+## 2026-12-01 09:18 UTC — 8 new job(s)
+
+- **AI & Automation Engineer** at BURN (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ai-and-automation-engineer-burn
+- **Cloud Engineer- 3 Positions** at Onfon Mobile (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/cloud-engineer-3-positions-onfon-mobile
+- **ICT Officer II** at National Lottery Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-ii-national-lottery-board
+- **Senior ICT Officer** at National Lottery Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-national-lottery-board
+- **Senior ICT Officer** at Nairobi Centre for International Arbitration (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-nairobi-centre-for-international-arbitration-1
+- **Senior ICT Officer** at CDL Human Resource (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-ict-officer-cdl-human-resource/
+- **Finance and Grants Officer** at Child Rights African Network (CRAN) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/finance-grants-officer-child-rights-african-network-cran/
+- **Specialist II, Education and Proposal Management** at Child Fund International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/specialist-ii-education-proposal-management-child-fund-international/
