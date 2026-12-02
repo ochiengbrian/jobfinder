@@ -10906,3 +10906,18 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/finance-grants-officer-child-rights-african-network-cran/
 - **Specialist II, Education and Proposal Management** at Child Fund International (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/specialist-ii-education-proposal-management-child-fund-international/
+
+## 2026-12-02 07:34 UTC — 6 new job(s)
+
+- **Senior Backend Engineer III (.NET)** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-backend-engineer-iii-net-m-kopa-solar
+- **Senior Backend Engineer II (.NET)** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-backend-engineer-ii-net-m-kopa-solar
+- **Senior Associate Cloud Architect – Azure, Security & AI** at NTT Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-associate-cloud-architect-azure-security-and-ai-ntt-ltd
+- **Monitoring and Evaluation Officer** at MashinaniWORKS (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-and-evaluation-officer-mashinaniworks
+- **Intern - Community Development** at MashinaniWORKS (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/intern-community-development-mashinaniworks
+- **Facility Administrator (HR Background) for Vegetable Oil Extraction Plant) – Bonje, Kenya** at WTS Energy (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/facility-administrator-hr-background-vegetable-oil-extraction-plant-bonje-kenya-wts-energy/
