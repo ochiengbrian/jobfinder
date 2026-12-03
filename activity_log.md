@@ -10921,3 +10921,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/intern-community-development-mashinaniworks
 - **Facility Administrator (HR Background) for Vegetable Oil Extraction Plant) – Bonje, Kenya** at WTS Energy (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/facility-administrator-hr-background-vegetable-oil-extraction-plant-bonje-kenya-wts-energy/
+
+## 2026-12-03 09:48 UTC — 8 new job(s)
+
+- **Evaluation Specialists, Methodologists and Data Analysts** at SoCha (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/evaluation-specialists-methodologists-and-data-analysts-socha
+- **Full Stack Software Developer** at Farsight Africa Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/full-stack-software-developer-farsight-africa-group
+- **Software Engineering Team Lead** at Naivas (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-engineering-team-lead-naivas
+- **Field Officers (6 Positions)-Mombasa** at Africa Management Solutions Limited (AMSOL) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officers-6-positions-mombasa-africa-management-solutions-limited-amsol
+- **Field Officers (6 Positions)-Meru** at Africa Management Solutions Limited (AMSOL) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officers-6-positions-meru-africa-management-solutions-limited-amsol
+- **Trainers - Social Work and Community Development - 3 Posts** at Ramogi Institute of Advanced Technology (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-social-work-and-community-development-3-posts-ramogi-institute-of-advanced-technology
+- **Accountant (Construction & Engineering)** at Summit Recruitment and Search (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/accountant-construction-engineering-summit-recruitment-search/
+- **Founding Principal/General Manager (Education) – Bungoma** at Summit Recruitment and Search (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/founding-principal-general-manager-education-bungoma-summit-recruitment-search/
