@@ -10940,3 +10940,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/accountant-construction-engineering-summit-recruitment-search/
 - **Founding Principal/General Manager (Education) – Bungoma** at Summit Recruitment and Search (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/founding-principal-general-manager-education-bungoma-summit-recruitment-search/
+
+## 2026-12-04 07:08 UTC — 1 new job(s)
+
+- **Software Engineering Team Lead** at Naivas (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-engineering-team-lead-naivas/
