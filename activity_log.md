@@ -10945,3 +10945,20 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Software Engineering Team Lead** at Naivas (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/software-engineering-team-lead-naivas/
+
+## 2026-12-04 16:41 UTC — 7 new job(s)
+
+- **Data Analyst Grade 11: Office of the Registrar (Academic)** at Kenyatta University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-analyst-grade-11-office-of-the-registrar-academic-kenyatta-university
+- **Lecturer-Software Engineering  /Computer Science** at Gretsa University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-software-engineering-computer-science-gretsa-university-1
+- **Attachment - Planning, Monitoring and Evaluation** at Eldoret Water and Sanitation Company Limited (ELDOWAS) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/attachment-planning-monitoring-and-evaluation-eldoret-water-and-sanitation-company-limited-eldowas
+- **Software Engineering Team Lead** at Naivas (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-engineering-team-lead-naivas/
+- **Lead Enterprise Architect** at Open Society Foundations (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/lead-enterprise-architect-open-society-foundations/
+- **Finance Specialist – Financial Reporting and Control** at CEVA Logistics (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/finance-specialist-financial-reporting-control-ceva-logistics/
+- **Business Development Officer** at Zade Associates LLP (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-zade-associates-llp/
