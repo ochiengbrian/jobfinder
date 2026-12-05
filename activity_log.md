@@ -10962,3 +10962,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/finance-specialist-financial-reporting-control-ceva-logistics/
 - **Business Development Officer** at Zade Associates LLP (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officer-zade-associates-llp/
+
+## 2026-12-05 10:08 UTC — 1 new job(s)
+
+- **Monitoring & Evaluation Trainer** at Mediacrest Training College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-and-evaluation-trainer-mediacrest-training-college
