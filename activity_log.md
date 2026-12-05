@@ -10967,3 +10967,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Monitoring & Evaluation Trainer** at Mediacrest Training College (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/monitoring-and-evaluation-trainer-mediacrest-training-college
+
+## 2026-12-05 19:51 UTC — 1 new job(s)
+
+- **Monitoring & Evaluation Trainer** at Mediacrest Training College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-and-evaluation-trainer-mediacrest-training-college
