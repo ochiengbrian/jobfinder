@@ -11003,3 +11003,36 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/market-developer-mini-group-2
 - **Information Technology Audit Manager** at AutoXpress Ltd (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/information-technology-audit-manager-autoxpress-ltd/
+
+## 2026-12-08 12:48 UTC — 15 new job(s)
+
+- **Sustainability Data Analyst** at Bata (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/sustainability-data-analyst-bata
+- **Enterprise MIS & Business Intelligence Analyst** at Sheer Logic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/enterprise-mis-and-business-intelligence-analyst-sheer-logistics
+- **Principal Software Developer** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-software-developer-britam-1
+- **DevOps Manager** at Apeiro Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/devops-manager-apeiro
+- **Assembly Engineer** at CFAO Mobility Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assembly-engineer-cfao-mobility-kenya-1
+- **Welding Engineer** at CFAO Mobility Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/welding-engineer-cfao-mobility-kenya-1
+- **Lecturers- Electrical and Electronics Engineering** at Meru University of Science and Technology (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturers-electrical-and-electronics-engineering-meru-university-of-science-and-technology
+- **Senior Lecturer-Mechatronics Engineering** at Meru University of Science and Technology (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-lecturer-mechatronics-engineering-meru-university-of-science-and-technology
+- **Deputy Director, Information and Communication Technology, Information Security and Business Continuity** at IEBC - Independent Electoral and Boundaries Commission (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/deputy-director-information-and-communication-technology-information-security-and-business-continuity-iebc-independent-electoral-and-boundaries-commission
+- **Information Systems Officer** at Jambojet (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/information-systems-officer-jambojet
+- **Management Information Systems Officer I** at Unclaimed Financial Assets Authority (UFAA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/management-information-systems-officer-i-unclaimed-financial-assets-authority-ufaa
+- **Management Information Systems Officer II** at Unclaimed Financial Assets Authority (UFAA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/management-information-systems-officer-ii-unclaimed-financial-assets-authority-ufaa
+- **Sports Administrator** at Strathmore University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/sports-administrator-strathmore-university-2
+- **Principal Office Administrator** at Unclaimed Financial Assets Authority (UFAA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-office-administrator-unclaimed-financial-assets-authority-ufaa
+- **Field Officer (Magarini) (Fixed Term Contract)** at GiveDirectly (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-magarini-fixed-term-contract-givedirectly
