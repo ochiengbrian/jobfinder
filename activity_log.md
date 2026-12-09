@@ -11036,3 +11036,30 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/principal-office-administrator-unclaimed-financial-assets-authority-ufaa
 - **Field Officer (Magarini) (Fixed Term Contract)** at GiveDirectly (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/field-officer-magarini-fixed-term-contract-givedirectly
+
+## 2026-12-09 14:10 UTC — 12 new job(s)
+
+- **InfoSec Engineer ( 4 months Fixed Term Contract)** at Tezza Business Solutions Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/infosec-engineer-4-months-fixed-term-contract-tezza-business-solutions-ltd
+- **Systems Engineer- Cybersecurity (L2)** at NTT Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/systems-engineer-cybersecurity-l2-ntt-ltd
+- **Mechanical Engineer** at Octavia Carbon (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineer-octavia-carbon
+- **Junior IT Systems Administrator (Nairobi)** at Airflo Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/junior-it-systems-administrator-nairobi-airflo-limited
+- **IT Support & Systems Intern** at Kuza Asset Management (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/it-support-and-systems-intern-kuza-asset-management
+- **Leasing Administrator (Property Management / Leasing) R** at Peoplelink Consultants Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/leasing-administrator-property-management-leasing-r-peoplelink-consultants-ltd
+- **Hakikisha Technical Administrator** at Constitution & Reform Education Consortium (CRECO) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hakikisha-technical-administrator-constitution-and-reform-education-consortium-creco
+- **Application Developer** at Solvo Global (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/application-developer-solvo-global-1
+- **Field Officer – Laboratory** at Mission for Essential Drugs and Supplies (MEDS) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-laboratory-mission-for-essential-drugs-and-supplies-meds
+- **Field Officer - Biomedical** at Mission for Essential Drugs and Supplies (MEDS) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-biomedical-mission-for-essential-drugs-and-supplies-meds-1
+- **Network and Service Operations Engineer L1** at NTT Ltd (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/network-service-operations-engineer-l1-ntt-ltd/
+- **Networking Service Delivery Field Support Engineer (L3)** at NTT Ltd (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/networking-service-delivery-field-support-engineer-l3-ntt-ltd/
