@@ -11063,3 +11063,12 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/network-service-operations-engineer-l1-ntt-ltd/
 - **Networking Service Delivery Field Support Engineer (L3)** at NTT Ltd (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/networking-service-delivery-field-support-engineer-l3-ntt-ltd/
+
+## 2026-12-10 06:07 UTC — 3 new job(s)
+
+- **Graduate Trainee Program – Electrical & Mechanical Engineering** at Twyford Tile (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/graduate-trainee-program-electrical-and-mechanical-engineering-twyford-tile
+- **Principal Engineer, Strategy and Architecture, Digital Platforms Enterprise Business** at Safaricom Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-engineer-strategy-and-architecture-digital-platforms-enterprise-business-safaricom-kenya
+- **Benefits Support Specialist (HR Systems & Client Support)** at Solvo Global (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/benefits-support-specialist-hr-systems-and-client-support-solvo-global
