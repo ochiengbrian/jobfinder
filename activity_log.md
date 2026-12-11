@@ -11072,3 +11072,68 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/principal-engineer-strategy-and-architecture-digital-platforms-enterprise-business-safaricom-kenya
 - **Benefits Support Specialist (HR Systems & Client Support)** at Solvo Global (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/benefits-support-specialist-hr-systems-and-client-support-solvo-global
+
+## 2026-12-11 17:36 UTC — 31 new job(s)
+
+- **Business Intelligence Analyst** at Moringa School (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/business-intelligence-analyst-moringa-school-2
+- **Trainer In Automotive Engineering -14 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-automotive-engineering-14-posts-thika-technical-training-institute
+- **Trainer Electrical Engineering Power Option -6 Posts- Degree** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-electrical-engineering-power-option-6-posts-degree-thika-technical-training-institute
+- **Trainer in Biomedical Engineering-4 Posts - Degree.** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-biomedical-engineering-4-posts-degree-thika-technical-training-institute
+- **Trainer in Mechanical Engineering - Plant Option -3 Postsdiploma** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-mechanical-engineering-plant-option-3-postsdiploma-thika-technical-training-institute
+- **Trainer in Mechanical Engineering - Production Option** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-mechanical-engineering-production-option-thika-technical-training-institute
+- **Trainer In Agriculture Engineering (Degree)- 2 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-agriculture-engineering-degree-2-posts-thika-technical-training-institute
+- **Trainer in Engineering Mathematics - 2 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-engineering-mathematics-2-posts-thika-technical-training-institute
+- **Field Service Engineer / Technician** at Atlas Copco (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-service-engineer-technician-atlas-copco
+- **Field Operations Engineer – Fibre (Centra Rift)** at HCS Affiliates Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-operations-engineer-fibre-centra-rift-hcs-affiliates-group
+- **Trainer in Engineering Mathematics -4 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-engineering-mathematics-4-posts-thika-technical-training-institute
+- **Senior ICT, MIS & Cyber Security Officer** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-mis-and-cyber-security-officer-cdl-human-resouce
+- **Deputy Director/Sub-County Administrator - 3 Posts** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/deputy-director-sub-county-administrator-3-posts-busia-county-public-service-board
+- **Ward Administrator - 9 Posts** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ward-administrator-9-posts-busia-county-public-service-board
+- **Village Administrator - Esikulu A Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-esikulu-a-village-busia-county-public-service-board
+- **Village Administrator - Nambale B Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-nambale-b-village-busia-county-public-service-board
+- **Village Administrator - Namwefumbo/Nambuku Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-namwefumbo-nambuku-village-busia-county-public-service-board
+- **Village Administrator - Alung’oli/Nakhakina Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-alungoli-nakhakina-village-busia-county-public-service-board
+- **Village Administrator - Machakus Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-machakus-village-busia-county-public-service-board
+- **Village Administrator - Lukolis Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-lukolis-village-busia-county-public-service-board
+- **Village Administrator - Lugala/Mango Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-lugala-mango-village-busia-county-public-service-board
+- **Village Administrator - Bumala B Village** at Busia County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/village-administrator-bumala-b-village-busia-county-public-service-board
+- **Business Development Specialist II, Business Development Pricer** at Catholic Relief (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-specialist-ii-business-development-pricer-catholic-relief-2/
+- **Operations Specialist / Project Administrator** at International Vaccine Institute (IVI) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/operations-specialist-project-administrator-international-vaccine-institute-ivi/
+- **Deputy Manager – IFA & Branch Network** at Madison Group Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/deputy-manager-ifa-branch-network-madison-group-limited/
+- **Associate Specialist, ICT Security Services** at Strathmore University (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/associate-specialist-ict-security-services-strathmore-university/
+- **Specialist, ICT Security Services** at Strathmore University (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/specialist-ict-security-services-strathmore-university/
+- **IT Lab Technician – Information Technology – 3 Posts** at Zetech University (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/lab-technician-information-technology-3-posts-zetech-university/
+- **Payroll & HR Administrator** at Bridge Talent Management (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/payroll-hr-administrator-bridge-talent-management/
+- **Director of Monitoring, Evaluation, Research and Learning, VisionFund International** at World Vision Kenya (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/director-monitoring-evaluation-research-learning-visionfund-international-world-vision-kenya/
+- **Country MEAL Specialist** at Feed the Children (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/country-meal-specialist-feed-children/
