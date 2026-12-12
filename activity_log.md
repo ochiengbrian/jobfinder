@@ -11137,3 +11137,20 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/director-monitoring-evaluation-research-learning-visionfund-international-world-vision-kenya/
 - **Country MEAL Specialist** at Feed the Children (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/country-meal-specialist-feed-children/
+
+## 2026-12-12 09:09 UTC — 7 new job(s)
+
+- **Data Engineer / API, Dashboard and Interoperability Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-engineer-api-dashboard-and-interoperability-specialist-corus-international-2
+- **Knowledge Management, Learning and Capacity Development Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/knowledge-management-learning-and-capacity-development-specialist-corus-international-2
+- **Lead Software Developer / Gateway Solution Architect** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-software-developer-gateway-solution-architect-corus-international-2
+- **Cybersecurity and Cloud Infrastructure Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/cybersecurity-and-cloud-infrastructure-specialist-corus-international-2
+- **Team Leader / Digital Platform and Systems Architecture Lead** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/team-leader-digital-platform-and-systems-architecture-lead-corus-international-2
+- **Senior ICT, MIS & Cyber Security Officer** at CDL Human Resource (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-ict-mis-cyber-security-officer-cdl-human-resource/
+- **Real Estate Sales Executive – Pazuri at Vipingo** at Superior Homes (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/real-estate-sales-executive-pazuri-vipingo-superior-homes/
