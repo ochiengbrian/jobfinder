@@ -11154,3 +11154,66 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/senior-ict-mis-cyber-security-officer-cdl-human-resource/
 - **Real Estate Sales Executive – Pazuri at Vipingo** at Superior Homes (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/real-estate-sales-executive-pazuri-vipingo-superior-homes/
+
+## 2026-12-15 21:10 UTC — 30 new job(s)
+
+- **Data Scientist I** at Innovations for Poverty Action (IPA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-scientist-i-innovations-for-poverty-action-ipa-1
+- **Data Analyst** at Nexus Staffing Solutions (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-analyst-nexus-staffing-solutions
+- **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/graduate-trainee-technical-presales-engineer-talent-grid-africa
+- **Mechanical Engineer-Production** at a Reputable Company (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineer-production-1
+- **Technician - Electrical Engineering** at Tseikuru National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/technician-electrical-engineering-tseikuru-national-polytechnic
+- **Systems Engineer (Commercial) - Kenya** at Fortinet (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/systems-engineer-commercial-kenya-fortinet
+- **ICT Officer II-Information Systems Development (3 Posts), Infrastructure & Shared Services (3 Posts) Information System Security (1 Posts)** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-ii-information-systems-development-3-posts-infrastructure-and-shared-services-3-posts-information-system-security-1-posts-kenya-national-examinations-council-knec
+- **ICT Officer** at Office of the Registrar of Political Parties (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-office-of-the-registrar-of-political-parties
+- **Senor ICT Officers-Information Systems Development (1 Post), Data Base Administrator (1 Post), Infrastructure & Shared Services (1 Post)** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senor-ict-officers-information-systems-development-1-post-data-base-administrator-1-post-infrastructure-and-shared-services-1-post-kenya-national-examinations-council-knec
+- **Information Systems Auditor** at M.P. Shah Hospital (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/information-systems-auditor-m-p-shah-hospital-1
+- **Assistant Director ICT, Management Information Systems** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-director-ict-management-information-systems-kenya-national-examinations-council-knec
+- **Office Administrator** at Office of the Registrar of Political Parties (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/office-administrator-office-of-the-registrar-of-political-parties-2
+- **Hospital Administrator** at Peoplelink Consultants Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hospital-administrator-peoplelink-consultants-ltd
+- **Assessments Administrator II** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assessments-administrator-ii-kenya-national-examinations-council-knec
+- **Assistant Office Administrator - 12 Posts** at Kenya Medical Research - KEMRI (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-office-administrator-12-posts-kemya-medical-research-kemri
+- **Retail Account Developer - Dagoretti North** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-dagoretti-north-treasure-communication-limited
+- **Retail Account Developer - Dagoretti South** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-dagoretti-south-treasure-communication-limited
+- **Retail Account Developer - Embakasi Central** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-central-treasure-communication-limited
+- **Retail Account Developer - Embakasi East** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-east-treasure-communication-limited
+- **Retail Account Developer - Embakasi North** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-north-treasure-communication-limited
+- **Retail Account Developer - Embakasi South** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-south-treasure-communication-limited
+- **Retail Account Developer - Embakasi West** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-west-treasure-communication-limited
+- **Retail Account Developer - Kamukunji** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kamukunji-treasure-communication-limited
+- **Retail Account Developer - Kasarani** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kasarani-treasure-communication-limited
+- **Retail Account Developer - Kibra** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kibra-treasure-communication-limited
+- **ICT Officer** at Dynamic Talent Recruiters (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/ict-officer-dynamic-talent-recruiters/
+- **Broadcast Engineer** at Mediamax Network Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/broadcast-engineer-mediamax-network-limited-3/
+- **Systems Engineer (Commercial) – Kenya** at Fortinet (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/systems-engineer-commercial-kenya-fortinet/
+- **Systems Engineer (Channel) – Kenya** at Fortinet (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/systems-engineer-channel-kenya-fortinet/
+- **Assistant Office Administrator – 12 Posts** at Kenya Medical Research – KEMRI (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/assistant-office-administrator-12-posts-kenya-medical-research-kemri/
