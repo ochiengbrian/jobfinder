@@ -11217,3 +11217,34 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/systems-engineer-channel-kenya-fortinet/
 - **Assistant Office Administrator – 12 Posts** at Kenya Medical Research – KEMRI (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/assistant-office-administrator-12-posts-kenya-medical-research-kemri/
+
+## 2026-12-16 09:47 UTC — 14 new job(s)
+
+- **IVD Service Engineer** at Microbiology E A Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ivd-service-engineer-microbiology-e-a-ltd
+- **Electrical Engineering Power Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineering-power-trainer-wote-technical-training-institute
+- **Automotive Engineering Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/automotive-engineering-trainer-wote-technical-training-institute
+- **ISP Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/isp-technician-fireside-engineering-group-2
+- **Rigging Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/rigging-technician-fireside-engineering-group
+- **OSP Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/osp-technician-fireside-engineering-group-1
+- **Hospital Administrator/ Healthcare Manager** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hospital-administrator-healthcare-manager-cdl-human-resouce-1
+- **Content Developers** at Kenya Institute of Supplies Examination Board (KISEB) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/content-developers-kenya-institute-of-supplies-examination-board-kiseb
+- **Knowledge Management and Communications Program Officer** at CARE (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/knowledge-management-and-communications-program-officer-care-international
+- **Project Officer (Partnership for Education of Health Professionals** at Amref Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-officer-partnership-for-education-of-health-professionals-amref-kenya
+- **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/graduate-trainee-technical-presales-engineer-talent-grid-africa/
+- **Information Systems Auditor** at M.P. Shah Hospital (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/information-systems-auditor-m-p-shah-hospital-2/
+- **Grants and Partnerships Officer** at Talent Grid Africa (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/grants-partnerships-officer-talent-grid-africa/
+- **Business Development Officer/Loan officer** at Jirani Smart (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-loan-officer-jirani-smart/
