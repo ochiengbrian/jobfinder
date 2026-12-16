@@ -11248,3 +11248,48 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/grants-partnerships-officer-talent-grid-africa/
 - **Business Development Officer/Loan officer** at Jirani Smart (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officer-loan-officer-jirani-smart/
+
+## 2026-12-16 19:51 UTC — 21 new job(s)
+
+- **Software Developer & Interoperability Specialist** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-and-interoperability-specialist-palladium-international
+- **Software Developer & Integration Specialist** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-and-integration-specialist-palladium-international
+- **Quality Assurance (QA) & DevOps Engineer** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/quality-assurance-qa-and-devops-engineer-palladium-international
+- **Snowflake/DBT Engineer** at Plan International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/snowflake-dbt-engineer-plan-international
+- **IVD Service Engineer** at Microbiology E A Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ivd-service-engineer-microbiology-e-a-ltd
+- **Electrical Engineering Power Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineering-power-trainer-wote-technical-training-institute
+- **Automotive Engineering Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/automotive-engineering-trainer-wote-technical-training-institute
+- **ISP Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/isp-technician-fireside-engineering-group-2
+- **Rigging Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/rigging-technician-fireside-engineering-group
+- **Front Office Administrator** at MGA Schools (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/front-office-administrator-mga-schools-1
+- **School Administrator** at The Playpin School (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/school-administrator-the-playpin-school
+- **Hospital Administrator/ Healthcare Manager** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hospital-administrator-healthcare-manager-cdl-human-resouce-1
+- **Content Developers** at Kenya Institute of Supplies Examination Board (KISEB) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/content-developers-kenya-institute-of-supplies-examination-board-kiseb
+- **Program Officer** at IREX (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/program-officer-irex
+- **Knowledge Management and Communications Program Officer** at CARE (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/knowledge-management-and-communications-program-officer-care-international
+- **Senior Project Officer Accountability and Safeguarding** at Catholic Relief (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-project-officer-accountability-and-safeguarding-catholic-relief
+- **Project Officer - Agriculture For Industry (A41)** at Kenya Association of Manufacturers (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-officer-agriculture-for-industry-a41-kenya-association-of-manufacturers
+- **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/graduate-trainee-technical-presales-engineer-talent-grid-africa/
+- **Information Systems Auditor** at M.P. Shah Hospital (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/information-systems-auditor-m-p-shah-hospital-2/
+- **Grants and Partnerships Officer** at Talent Grid Africa (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/grants-partnerships-officer-talent-grid-africa/
+- **Business Development Officer/Loan officer** at Jirani Smart (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-loan-officer-jirani-smart/
