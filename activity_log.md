@@ -11395,3 +11395,70 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/project-officer-agriculture-industry-a41-kenya-association-manufacturers/
 - **Senior Research and Development Officer** at Platinum Credit Limited (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-research-development-officer-platinum-credit-limited/
+
+## 2026-12-17 20:19 UTC — 32 new job(s)
+
+- **Lead Software Engineer– Digital Health & Surveillance Systems** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-software-engineer-digital-health-and-surveillance-systems-palladium-international
+- **Engineer II - Electrical - 2 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-ii-electrical-2-posts-public-service-commission-kenya-psck
+- **Engineering II- Mechanical** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-ii-mechanical-public-service-commission-kenya-psck
+- **Engineer[2] Water - 27 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-2-water-27-posts-public-service-commission-kenya-psck
+- **Engineering Technician–Water & Sewerages - 6 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-technician-water-and-sewerages-6-posts-public-service-commission-kenya-psck
+- **Site Engineer** at Goldmount Construction (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/site-engineer-goldmount-construction
+- **Electrical Engineer II (Electrical Services) - 2 Posts** at Narok County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineer-ii-electrical-services-2-posts-narok-county-public-service-board
+- **Engineer II (Water and Sanitation) - 3 Posts** at Narok County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-ii-water-and-sanitation-3-posts-narok-county-public-service-board
+- **Platform / DevSecops Engineer (Asst. Senior Manager)** at Diamond Trust Bank (DTB) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/platform-devsecops-engineer-asst-senior-manager-diamond-trust-bank-dtb
+- **Senior Technology Engineer** at BURN (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-technology-engineer-burn-1
+- **Information Security Lead** at BURN (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/information-security-lead-burn-1
+- **Contracts Administrator** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/contracts-administrator-tatu-city-limited-1
+- **Program Officer - 52 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/program-officer-52-posts-public-service-commission-kenya-psck
+- **Senior Program Officer, Higher Education Inclusion, RLO Engagement** at World University Service of Canada (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-program-officer-higher-education-inclusion-rlo-engagement-world-university-service-of-canada
+- **Project Officer** at Sote Hub (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-officer-sote-hub
+- **Monitoring, Evaluation and Reporting (MER) Officer** at Christian Health Association of Kenya (CHAK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-evaluation-and-reporting-mer-officer-christian-health-association-of-kenya-chak
+- **Project Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-assistant-ngo-kericho-summit-recruitment-and-search
+- **Procurement Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/procurement-assistant-ngo-kericho-summit-recruitment-and-search
+- **Communications Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/communications-assistant-ngo-kericho-summit-recruitment-and-search
+- **Software Developer & Integration Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-integration-specialist-palladium-international/
+- **Software Developer & Interoperability Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-interoperability-specialist-palladium-international/
+- **Quality Assurance (QA) & DevOps Engineer** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/quality-assurance-qa-devops-engineer-palladium-international/
+- **Lead Security Engineer** at M-KOPA Solar (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/lead-security-engineer-m-kopa-solar/
+- **Snowflake/DBT Engineer** at Plan International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/snowflake-dbt-engineer-plan-international/
+- **Change Management Analyst** at NCBA Group (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/change-management-analyst-ncba-group/
+- **Cyber Security Analyst** at Britam (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/cyber-security-analyst-britam-2/
+- **Senior Project Officer Accountability and Safeguarding** at Catholic Relief (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-project-officer-accountability-safeguarding-catholic-relief/
+- **Program Officer** at IREX (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/program-officer-irex/
+- **Internal Audit Officer** at Kimisitu Sacco (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/internal-audit-officer-kimisitu-sacco/
+- **Marketing Team Member – Business Development Officers** at Nexus Staffing Solutions (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/marketing-team-member-business-development-officers-nexus-staffing-solutions/
+- **Project Officer – Agriculture For Industry (A41)** at Kenya Association of Manufacturers (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/project-officer-agriculture-industry-a41-kenya-association-manufacturers/
+- **Senior Research and Development Officer** at Platinum Credit Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-research-development-officer-platinum-credit-limited/
