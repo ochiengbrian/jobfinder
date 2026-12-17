@@ -11293,3 +11293,42 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/grants-partnerships-officer-talent-grid-africa/
 - **Business Development Officer/Loan officer** at Jirani Smart (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officer-loan-officer-jirani-smart/
+
+## 2026-12-17 08:04 UTC — 18 new job(s)
+
+- **Civil Engineering Trainer** at The Michuki National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/civil-engineering-trainer-the-michuki-national-polytechnic
+- **Biomedical Engineering Technologist** at Marie Stopes (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/biomedical-engineering-technologist-marie-stopes
+- **Lead Security Engineer** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-security-engineer-m-kopa-solar
+- **Assistant Office Administrator III** at The Michuki National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-office-administrator-iii-the-michuki-national-polytechnic
+- **Contracts Administrator** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/contracts-administrator-tatu-city-limited-1
+- **Senior Program Officer, Higher Education Inclusion, RLO Engagement** at World University Service of Canada (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-program-officer-higher-education-inclusion-rlo-engagement-world-university-service-of-canada
+- **Project Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-assistant-ngo-kericho-summit-recruitment-and-search
+- **Procurement Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/procurement-assistant-ngo-kericho-summit-recruitment-and-search
+- **Communications Assistant (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/communications-assistant-ngo-kericho-summit-recruitment-and-search
+- **Software Developer & Integration Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-integration-specialist-palladium-international/
+- **Software Developer & Interoperability Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-interoperability-specialist-palladium-international/
+- **Quality Assurance (QA) & DevOps Engineer** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/quality-assurance-qa-devops-engineer-palladium-international/
+- **Snowflake/DBT Engineer** at Plan International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/snowflake-dbt-engineer-plan-international/
+- **Cyber Security Analyst** at Britam (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/cyber-security-analyst-britam-2/
+- **Program Officer** at IREX (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/program-officer-irex/
+- **Internal Audit Officer** at Kimisitu Sacco (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/internal-audit-officer-kimisitu-sacco/
+- **Project Officer – Agriculture For Industry (A41)** at Kenya Association of Manufacturers (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/project-officer-agriculture-industry-a41-kenya-association-manufacturers/
+- **Senior Research and Development Officer** at Platinum Credit Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-research-development-officer-platinum-credit-limited/
