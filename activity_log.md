@@ -11462,3 +11462,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/project-officer-agriculture-industry-a41-kenya-association-manufacturers/
 - **Senior Research and Development Officer** at Platinum Credit Limited (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-research-development-officer-platinum-credit-limited/
+
+## 2026-12-18 07:45 UTC — 4 new job(s)
+
+- **Trainer - Agriculture Engineering** at Bungoma National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-agriculture-engineering-bungoma-national-polytechnic
+- **Information Systems (Library) - Intern** at Nakuru Training Institute (NTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/information-systems-library-intern-nakuru-training-institute-nti
+- **Office Caretaker (NGO) – Kericho** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/office-caretaker-ngo-kericho-summit-recruitment-and-search
+- **Head Chef (NGO)** at Summit Recruitment and Search (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/head-chef-ngo-summit-recruitment-and-search-1
