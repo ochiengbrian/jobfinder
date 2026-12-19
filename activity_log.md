@@ -11521,3 +11521,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/head-chef-ngo-summit-recruitment-and-search-1
 - **Associate Engineer – Factory Innovation MEA – Mars Snacking Nairobi, Kenya** at Mars (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/associate-engineer-factory-innovation-mea-mars-snacking-nairobi-kenya-mars/
+
+## 2026-12-19 07:24 UTC — 1 new job(s)
+
+- **Senior Program Officer, Nutrition Data** at Gates Foundation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-program-officer-nutrition-data-gates-foundation
