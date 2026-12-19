@@ -11535,3 +11535,12 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/business-development-officer-equity-afia-2/
 - **Senior Grants Manager (Nairobi)** at Center for Civilians in Conflict (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-grants-manager-nairobi-center-civilians-conflict/
+
+## 2026-12-19 18:06 UTC — 3 new job(s)
+
+- **Senior Program Officer, Nutrition Data** at Gates Foundation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-program-officer-nutrition-data-gates-foundation
+- **Business Development Officer** at Equity Afia (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-equity-afia-2/
+- **Senior Grants Manager (Nairobi)** at Center for Civilians in Conflict (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-grants-manager-nairobi-center-civilians-conflict/
