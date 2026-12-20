@@ -11564,3 +11564,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/trainers-water-engineering-bumbe-technical-training-institute-btti
 - **Trainers - Building and Civil Engineering - 5 Posts** at Bumbe Technical Training Institute (BTTI) (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/trainers-building-and-civil-engineering-5-posts-bumbe-technical-training-institute-btti
+
+## 2026-12-20 18:18 UTC — 4 new job(s)
+
+- **Trainers -Electrical and Electronics Engineering - 3 Posts** at Bumbe Technical Training Institute (BTTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-electrical-and-electronics-engineering-3-posts-bumbe-technical-training-institute-btti
+- **Trainers - Automotive Engineering - 2 Posts** at Bumbe Technical Training Institute (BTTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-automotive-engineering-2-posts-bumbe-technical-training-institute-btti
+- **Trainers - Water Engineering** at Bumbe Technical Training Institute (BTTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-water-engineering-bumbe-technical-training-institute-btti
+- **Trainers - Building and Civil Engineering - 5 Posts** at Bumbe Technical Training Institute (BTTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-building-and-civil-engineering-5-posts-bumbe-technical-training-institute-btti
