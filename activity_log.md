@@ -11613,3 +11613,32 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/community-development-officer-i-3-posts-kirinyaga-county
 - **Business Development Officers** at Jubilee Insurance – 5 Positions (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officers-jubilee-insurance-5-positions/
+
+## 2026-12-21 20:47 UTC — 13 new job(s)
+
+- **Solutions Engineer – AI & SaaS** at a Reputable Company (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/solutions-engineer-ai-and-saas
+- **Engineering and Design Manager** at Orchid HR Outsourcing (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-and-design-manager-orchid-hr-outsourcing
+- **Road Logistics Customer Service Administrator** at Kuehne + Nagel (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/road-logistics-customer-service-administrator-kuehne-nagel
+- **Senior Office Administrator II** at Bomet University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-office-administrator-ii-bomet-university-college
+- **Assistant Office Administrator - 8 Posts** at County Government of Kirinyaga (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-office-administrator-8-posts-kirinyaga-county
+- **Ward Administrators - 2 Posts** at County Government of Kirinyaga (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ward-administrators-2-posts-kirinyaga-county
+- **Sub-county Administrator** at County Government of Kirinyaga (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/sub-county-administrator-kirinyaga-county-1
+- **Project Officer - CORE Group Partners Project- Lamu, Kenya** at Catholic Relief (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-officer-core-group-partners-project-lamu-kenya-catholic-relief
+- **Senior Project Officer - CORE Group Partners Project** at Catholic Relief (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-project-officer-core-group-partners-project-catholic-relief
+- **Project Officer - CORE Group Partners Project - Turkana, Kenya** at Catholic Relief (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-officer-core-group-partners-project-turkana-kenya-catholic-relief
+- **Community Development Assistant - 2 Posts** at County Government of Kirinyaga (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/community-development-assistant-2-posts-kirinyaga-county
+- **Community Development Officer I - 3 Posts** at County Government of Kirinyaga (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/community-development-officer-i-3-posts-kirinyaga-county
+- **Business Development Officers** at Jubilee Insurance – 5 Positions (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officers-jubilee-insurance-5-positions/
