@@ -11671,3 +11671,40 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/head-information-technology-kemri-wellcome-trust-research-programme-kwtrp/
 - **Business Development Officer** at Equity Afia (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officer-equity-afia-3/
+
+## 2026-12-22 18:44 UTC — 17 new job(s)
+
+- **Senior Analyst - Data, Evidence and Digital Analytics** at International Livestock Research Institute (ILRI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-analyst-data-evidence-and-digital-analytics-international-livestock-research-institute-ilri
+- **Software Developer** at KEMRI Wellcome Trust Research Programme (KWTRP) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-kemri-wellcome-trust-research-programme-kwtrp-1
+- **Trainer- Electrical Engineering (Power Option): -3 Post** at Bondo Technical and Vocational College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-electrical-engineering-power-option-3-post-bondo-technical-and-vocational-college
+- **Senior Engineer: Technical Support- Kenya** at Cellulant Corporation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-engineer-technical-support-kenya-cellulant-corporation
+- **Electrical & ELV Quality Control Engineer** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-and-elv-quality-control-engineer-tatu-city-limited
+- **Mechanical Quality Control Engineer** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-quality-control-engineer-tatu-city-limited
+- **Manager, Engineering** at Agro-Chemical and Food Company (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/manager-engineering-agro-chemical-and-food-company-3
+- **Relationship Administrator** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/relationship-administrator-britam
+- **Senior Assistant Office Administrator** at Technical and Vocational Education and Training Authority (TVETA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-assistant-office-administrator-technical-and-vocational-education-and-training-authority-tveta
+- **Assistant Office Administrator** at Technical and Vocational Education and Training Authority (TVETA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-office-administrator-technical-and-vocational-education-and-training-authority-tveta
+- **National Project Officer** at Ministry of Agriculture and Livestock Development (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/national-project-officer-ministry-of-agriculture-and-livestock-development
+- **Senior Analyst – Data, Evidence and Digital Analytics** at International Livestock Research Institute (ILRI) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-analyst-data-evidence-digital-analytics-international-livestock-research-institute-ilri/
+- **Governance, Risk & Compliance (GRC) Analyst** at CloudFactory (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/governance-risk-compliance-grc-analyst-cloudfactory/
+- **Head Of Information Technology** at KEMRI Wellcome Trust Research Programme (KWTRP) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/head-information-technology-kemri-wellcome-trust-research-programme-kwtrp/
+- **Grants Officer, East Africa** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/grants-officer-east-africa-palladium-international/
+- **Business Development Officer** at Equity Afia (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-equity-afia-3/
+- **Program Specialist – Master Trainer, NYOTA Refugee Business Development Service Specialist** at Danish Refugee Council (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/program-specialist-master-trainer-nyota-refugee-business-development-service-specialist-danish-refugee-council-2/
