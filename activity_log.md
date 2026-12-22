@@ -11642,3 +11642,32 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/community-development-officer-i-3-posts-kirinyaga-county
 - **Business Development Officers** at Jubilee Insurance – 5 Positions (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/business-development-officers-jubilee-insurance-5-positions/
+
+## 2026-12-22 11:04 UTC — 13 new job(s)
+
+- **Senior Analyst - Data, Evidence and Digital Analytics** at International Livestock Research Institute (ILRI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-analyst-data-evidence-and-digital-analytics-international-livestock-research-institute-ilri
+- **Software Developer** at KEMRI Wellcome Trust Research Programme (KWTRP) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-kemri-wellcome-trust-research-programme-kwtrp-1
+- **Senior Engineer: Technical Support- Kenya** at Cellulant Corporation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-engineer-technical-support-kenya-cellulant-corporation
+- **Electrical & ELV Quality Control Engineer** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-and-elv-quality-control-engineer-tatu-city-limited
+- **Mechanical Quality Control Engineer** at Tatu City Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-quality-control-engineer-tatu-city-limited
+- **Manager, Engineering** at Agro-Chemical and Food Company (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/manager-engineering-agro-chemical-and-food-company-3
+- **Senior Assistant Office Administrator** at Technical and Vocational Education and Training Authority (TVETA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-assistant-office-administrator-technical-and-vocational-education-and-training-authority-tveta
+- **Assistant Office Administrator** at Technical and Vocational Education and Training Authority (TVETA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-office-administrator-technical-and-vocational-education-and-training-authority-tveta
+- **National Project Officer** at Ministry of Agriculture and Livestock Development (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/national-project-officer-ministry-of-agriculture-and-livestock-development
+- **Senior Analyst – Data, Evidence and Digital Analytics** at International Livestock Research Institute (ILRI) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-analyst-data-evidence-digital-analytics-international-livestock-research-institute-ilri/
+- **Governance, Risk & Compliance (GRC) Analyst** at CloudFactory (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/governance-risk-compliance-grc-analyst-cloudfactory/
+- **Head Of Information Technology** at KEMRI Wellcome Trust Research Programme (KWTRP) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/head-information-technology-kemri-wellcome-trust-research-programme-kwtrp/
+- **Business Development Officer** at Equity Afia (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/business-development-officer-equity-afia-3/
