@@ -11727,3 +11727,32 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/trainers-social-work-and-community-development-3-posts-kaimosi-friends-national-polytechnic
 - **Monitoring Assistant** at World Food Programme (WFP) (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/monitoring-assistant-world-food-programme-wfp/
+
+## 2026-12-23 17:04 UTC — 13 new job(s)
+
+- **Data Analyst** at Phoenix Capital (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-analyst-phoenix-capital
+- **Mechanical Engineering Trainer** at Musketeers Institute of Science and Technology (MIST) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineering-trainer-musketeers-institute-of-science-and-technology-mist
+- **Operations Support Engineer-Power & Air Conditioning** at HCS Affiliates Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/operations-support-engineer-power-and-air-conditioning-hcs-affiliates-group
+- **Biomedical Engineer** at Guardian Hospital Meru (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/biomedical-engineer-guardian-hospital-meru
+- **Electrical Engineer** at Q-Sourcing Servtec Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineer-q-sourcing-servtec-group
+- **Welding & Automation Engineer** at MSVL Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/welding-and-automation-engineer-msvl-group
+- **Maintenance & Tooling Engineer** at MSVL Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/maintenance-and-tooling-engineer-msvl-group
+- **Trainers - Mechanical Engineering (Production) - 2 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-mechanical-engineering-production-2-posts-kaimosi-friends-national-polytechnic
+- **Trainers - Automotive Engineering** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-automotive-engineering-kaimosi-friends-national-polytechnic
+- **Trainers - Civil Engineering - 2 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-civil-engineering-2-posts-kaimosi-friends-national-polytechnic
+- **Field Officer - Sourcing** at TakaTaka Solutions (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-sourcing-takataka-solutions-3
+- **Trainers - Social Work & Community Development - 3 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-social-work-and-community-development-3-posts-kaimosi-friends-national-polytechnic
+- **Monitoring Assistant** at World Food Programme (WFP) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/monitoring-assistant-world-food-programme-wfp/
