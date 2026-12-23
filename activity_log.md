@@ -11708,3 +11708,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/business-development-officer-equity-afia-3/
 - **Program Specialist – Master Trainer, NYOTA Refugee Business Development Service Specialist** at Danish Refugee Council (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/program-specialist-master-trainer-nyota-refugee-business-development-service-specialist-danish-refugee-council-2/
+
+## 2026-12-23 08:17 UTC — 8 new job(s)
+
+- **Electrical Engineer** at Q-Sourcing Servtec Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineer-q-sourcing-servtec-group
+- **Welding & Automation Engineer** at MSVL Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/welding-and-automation-engineer-msvl-group
+- **Maintenance & Tooling Engineer** at MSVL Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/maintenance-and-tooling-engineer-msvl-group
+- **Trainers - Mechanical Engineering (Production) - 2 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-mechanical-engineering-production-2-posts-kaimosi-friends-national-polytechnic
+- **Trainers - Automotive Engineering** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-automotive-engineering-kaimosi-friends-national-polytechnic
+- **Trainers - Civil Engineering - 2 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-civil-engineering-2-posts-kaimosi-friends-national-polytechnic
+- **Trainers - Social Work & Community Development - 3 Posts** at Kaimosi Friends National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-social-work-and-community-development-3-posts-kaimosi-friends-national-polytechnic
+- **Monitoring Assistant** at World Food Programme (WFP) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/monitoring-assistant-world-food-programme-wfp/
