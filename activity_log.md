@@ -11792,3 +11792,26 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/senior-backend-engineer-iii-net-m-kopa-solar-1
 - **Data Analyst** at Phoenix Capital (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/data-analyst-phoenix-capital/
+
+## 2026-12-24 13:10 UTC — 10 new job(s)
+
+- **Monitoring, Evaluation and Learning Officer** at Child.Org (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-evaluation-and-learning-officer-child-org
+- **Senior Backend Engineer III (.NET)** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-backend-engineer-iii-net-m-kopa-solar-1
+- **Field Sales Engineer** at Alfa Laval (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-sales-engineer-alfa-laval-1
+- **Digital Platforms Engineer** at PACIS Insurance (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/digital-platforms-engineer-pacis-insurance
+- **Management Services Associate (Engineering)** at World Food Programme (WFP) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/management-services-associate-engineering-world-food-programme-wfp
+- **Internship — Engineering, Water Technology & Irrigation** at Finetouch Africa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/internship-engineering-water-technology-and-irrigation-finetouch-africa
+- **Odoo ERP Developer** at Amara Capital Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/odoo-erp-developer-amara-capital-limited
+- **Monitoring & Evaluation Officer** at Food for the Hungry (FH Kenya) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-and-evaluation-officer-food-for-the-hungry-fh-kenya-1
+- **Data Analyst** at Phoenix Capital (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/data-analyst-phoenix-capital/
+- **Customer Engagement & Solutions Specialist** at Pawa IT Solutions (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/customer-engagement-solutions-specialist-pawa-solutions-2/
