@@ -11785,3 +11785,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/trainers-social-work-and-community-development-3-posts-kaimosi-friends-national-polytechnic
 - **Monitoring Assistant** at World Food Programme (WFP) (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/monitoring-assistant-world-food-programme-wfp/
+
+## 2026-12-24 04:39 UTC — 2 new job(s)
+
+- **Senior Backend Engineer III (.NET)** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-backend-engineer-iii-net-m-kopa-solar-1
+- **Data Analyst** at Phoenix Capital (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/data-analyst-phoenix-capital/
