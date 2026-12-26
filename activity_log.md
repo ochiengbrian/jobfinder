@@ -11861,3 +11861,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/data-analyst-phoenix-capital/
 - **Customer Engagement & Solutions Specialist** at Pawa IT Solutions (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/customer-engagement-solutions-specialist-pawa-solutions-2/
+
+## 2026-12-26 12:23 UTC — 2 new job(s)
+
+- **Odoo ERP Developer** at Amara Capital Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/odoo-erp-developer-amara-capital-limited/
+- **Digital Platforms Engineer** at PACIS Insurance (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/digital-platforms-engineer-pacis-insurance/
