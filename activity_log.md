@@ -11868,3 +11868,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/odoo-erp-developer-amara-capital-limited/
 - **Digital Platforms Engineer** at PACIS Insurance (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/digital-platforms-engineer-pacis-insurance/
+
+## 2026-12-26 18:41 UTC — 2 new job(s)
+
+- **Odoo ERP Developer** at Amara Capital Limited (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/odoo-erp-developer-amara-capital-limited/
+- **Digital Platforms Engineer** at PACIS Insurance (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/digital-platforms-engineer-pacis-insurance/
