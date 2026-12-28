@@ -11899,3 +11899,20 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/risk-insights-prevention-analyst-save-children/
 - **Senior Specialist, Investigations** at Save the Children (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-specialist-investigations-save-children/
+
+## 2026-12-28 20:38 UTC — 7 new job(s)
+
+- **Hospital Administrator** at Kerugoya Fortis Medical And Cancer Centre Hospital (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hospital-administrator-kerugoya-fortis-medical-and-cancer-centre-hospital
+- **Office Administrator** at Onland Realtors Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/office-administrator-onland-realtors-limited
+- **Senior Scientist – Digital Agriculture** at International Livestock Research Institute (ILRI) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-scientist-digital-agriculture-international-livestock-research-institute-ilri-2/
+- **Enterprise Product Manager – Network-as-a-Service (NaaS)** at Airtel (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/enterprise-product-manager-network-service-naas-airtel/
+- **Deployable Education in Emergencies Specialist** at Plan International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/deployable-education-emergencies-specialist-plan-international-2/
+- **Risk Insights & Prevention Analyst** at Save the Children (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/risk-insights-prevention-analyst-save-children/
+- **Senior Specialist, Investigations** at Save the Children (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-specialist-investigations-save-children/
