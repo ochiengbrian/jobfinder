@@ -11921,3 +11921,24 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Field Officer** at BM Security (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/field-officer-bm-security-1
+
+## 2026-12-29 14:30 UTC — 9 new job(s)
+
+- **Mechanical & Electrical Maintenance Engineer** at Design Perfection Products (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-and-electrical-maintenance-engineer-design-perfection-products
+- **Water Engineering Design and Contract Management Specialist** at UN-Habitat (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/water-engineering-design-and-contract-management-specialist-un-habitat
+- **Biomedical Engineering Technologist II** at Ministry of Health (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/biomedical-engineering-technologist-ii-ministry-of-health
+- **Electrical Engineering Technologist** at Ministry of Health (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineering-technologist-ministry-of-health
+- **Mechanical Engineering Technologist** at Ministry of Health (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineering-technologist-ministry-of-health
+- **Associate Systems Administrator** at Adept Systems (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/associate-systems-administrator-adept-systems
+- **IT / Systems Administrator** at ATL Global Business (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/it-systems-administrator-atl-global-business
+- **Hospital Administrator - 1 Post** at Texascoles Medical Center (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hospital-administrator-1-post-texascoles-medical-center
+- **Field Officer** at BM Security (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-bm-security-1
