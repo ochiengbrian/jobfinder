@@ -11916,3 +11916,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/risk-insights-prevention-analyst-save-children/
 - **Senior Specialist, Investigations** at Save the Children (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-specialist-investigations-save-children/
+
+## 2026-12-29 04:11 UTC — 1 new job(s)
+
+- **Field Officer** at BM Security (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-officer-bm-security-1
