@@ -11965,3 +11965,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/hospital-administrator-1-post-texascoles-medical-center
 - **Field Officer** at BM Security (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/field-officer-bm-security-1
+
+## 2026-12-30 11:34 UTC — 8 new job(s)
+
+- **Lecturer - Artificial Intelligence & Data Science** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-artificial-intelligence-and-data-science-umma-university
+- **Lecturer - Software Architecture & Engineering** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-software-architecture-and-engineering-umma-university
+- **Technical Trainer - Electrical Engineering (Power Option)** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/technical-trainer-electrical-engineering-power-option-umma-university
+- **Lecturer -Cybersecurity** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-cybersecurity-umma-university
+- **Technician - Power Systems & Electrical Machines** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/technician-power-systems-and-electrical-machines-umma-university
+- **Technician -  Electronics & Microprocessor Systems** at Umma University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/technician-electronics-and-microprocessor-systems-umma-university
+- **Assistant System Administrator** at Home Business Sacco (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/assistant-system-administrator-home-business-sacco-2/
+- **Climate Assessment Specialist for East Africa** at IMPACT Initiatives (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/climate-assessment-specialist-east-africa-impact-initiatives/
