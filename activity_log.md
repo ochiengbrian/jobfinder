@@ -12003,3 +12003,12 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/assistant-system-administrator-home-business-sacco-2/
 - **Climate Assessment Specialist for East Africa** at IMPACT Initiatives (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/climate-assessment-specialist-east-africa-impact-initiatives/
+
+## 2026-12-31 08:58 UTC — 3 new job(s)
+
+- **Full Stack Developer** at Brider Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/full-stack-developer-brider-group
+- **Principal ICT Officer-Software Engineer and Systems Developer** at Judicial Service Commission (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-ict-officer-software-engineer-and-systems-developer-judicial-service-commission
+- **Licensed Aircraft Engineer** at Safarilink Aviation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/licensed-aircraft-engineer-safarilink
