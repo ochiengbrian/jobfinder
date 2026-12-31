@@ -12012,3 +12012,12 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/principal-ict-officer-software-engineer-and-systems-developer-judicial-service-commission
 - **Licensed Aircraft Engineer** at Safarilink Aviation (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/licensed-aircraft-engineer-safarilink
+
+## 2026-12-31 17:45 UTC — 3 new job(s)
+
+- **Full Stack Developer** at Brider Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/full-stack-developer-brider-group
+- **Principal ICT Officer-Software Engineer and Systems Developer** at Judicial Service Commission (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-ict-officer-software-engineer-and-systems-developer-judicial-service-commission
+- **Licensed Aircraft Engineer** at Safarilink Aviation (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/licensed-aircraft-engineer-safarilink
