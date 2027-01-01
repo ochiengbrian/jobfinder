@@ -12037,3 +12037,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/ict-officer-caritas-mfb-1
 - **EFB / IT Officer** at ALS Limited (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/efb-it-officer-als-limited
+
+## 2027-01-01 22:01 UTC — 2 new job(s)
+
+- **ICT Officer** at Caritas MFB (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-caritas-mfb-1
+- **EFB / IT Officer** at ALS Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/efb-it-officer-als-limited
