@@ -12030,3 +12030,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/principal-ict-officer-software-engineer-and-systems-developer-judicial-service-commission
 - **Licensed Aircraft Engineer** at Safarilink Aviation (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/licensed-aircraft-engineer-safarilink
+
+## 2027-01-01 14:27 UTC — 2 new job(s)
+
+- **ICT Officer** at Caritas MFB (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-caritas-mfb-1
+- **EFB / IT Officer** at ALS Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/efb-it-officer-als-limited
