@@ -12057,3 +12057,16 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/lecturer-in-information-systems-security-and-forensics-kca-university-kcau
 - **Monitoring & Evaluation** at PaaMoja Initiative (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/monitoring-and-evaluation-paamoja-initiative
+
+## 2027-01-02 17:53 UTC — 5 new job(s)
+
+- **Senior Lecturer in Data Science and Artificial Intelligence** at KCA University (KCAU) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-lecturer-in-data-science-and-artificial-intelligence-kca-university-kcau-1
+- **Lecturer in Software Engineering** at KCA University (KCAU) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-in-software-engineering-kca-university-kcau
+- **Professor of Cybersecurity/ Networking** at KCA University (KCAU) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/professor-of-cybersecurity-networking-kca-university-kcau
+- **Lecturer in Information Systems Security and Forensics** at KCA University (KCAU) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-in-information-systems-security-and-forensics-kca-university-kcau
+- **Monitoring & Evaluation** at PaaMoja Initiative (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/monitoring-and-evaluation-paamoja-initiative
